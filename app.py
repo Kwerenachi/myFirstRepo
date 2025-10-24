@@ -1,12 +1,12 @@
 
 # Develop a program that takes a sentence as input and counts the number of words and characters. Include options to ignore spaces or punctuation.mport string
 import string
-sentence = input("Enter a sentence (or type 'exit' to quit): ")
+sentence = input("Enter a sentence (or type 'exit' to quit):")
 while True:
     sentence = input("Enter a sentence (or type 'exit' to quit): ")
     if sentence.lower() == 'exit':
-        break
-        print("Goodbye!")
+         print("Goodbye!")
+         break
        
     #EXIST OR Existyehow 
     ignore_space = input("Ignore spaces? (yes/no): ").strip().lower()
@@ -37,7 +37,7 @@ while True:
     # Count words
 words = sentence.split()
 word_count = len(words)
-    
+    whil
     # Process for character counting
 processed_sentence = sentence
 if ignore_punctuation:
